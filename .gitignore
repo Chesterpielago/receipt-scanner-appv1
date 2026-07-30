@@ -1,0 +1,9 @@
+node_modules/
+.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+.expo/
+dist/
+npm-debug.log
+*.log
+.DS_Store
